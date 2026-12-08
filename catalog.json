@@ -236,10 +236,10 @@
       "collection": "Complete Bible",
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
-      "verses": 31102,
+      "verses": 31104,
       "bytes": 5816320,
       "path": "hu/H_rev_Karoli_KSZE.sqlite3",
-      "sha256": "7570c2f3649f595e67e43fcb66e50bea9ffaf115e746838db6de9ddcd0b03c94"
+      "sha256": "efc07610c7c357464fc13e46e3ddb4c4e6f5a4609f6016586500fa67a83c6020"
     },
     {
       "id": "H_rev_Karoli_veritas",
