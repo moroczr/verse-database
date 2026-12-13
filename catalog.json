@@ -135,15 +135,15 @@
     },
     {
       "id": "H_Karoli_snc",
-      "name": "Károli Biblia (1590, szinkronizált)",
+      "name": "Károli Biblia (1908-as revízió alapján, szinkronizált)",
       "language": "hu",
       "collection": "Complete Bible",
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5214208,
+      "bytes": 5230592,
       "path": "hu/H_Karoli_snc.sqlite3",
-      "sha256": "4d4f53692ca9dde08614b1ae184e64a4eb69d024d27fab4b3296076aedf25f85"
+      "sha256": "c0a537b093abfcc3266801d5491478d8c80ef5b47c6594f8b1d62081f05129bc"
     },
     {
       "id": "H_Kecskemethy",
