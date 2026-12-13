@@ -9,9 +9,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 6303744,
+      "bytes": 5824512,
       "path": "hu/H_Aranyas.sqlite3",
-      "sha256": "c87bd392b3d25ce9b77871d1c25ea85f595f0e8be6d4d2138bf438d036d3f8d0"
+      "sha256": "bc18c146ec7ad3915d1120bdf060b8cb5bfc0074f82f56b3fd0389c8e0ab4a9a"
     },
     {
       "id": "H_Bekes-Dalos",
@@ -21,9 +21,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1376256,
+      "bytes": 1257472,
       "path": "hu/H_Bekes-Dalos.sqlite3",
-      "sha256": "7d20d44fef9f02aff3345c874503c082e22a51f3076dcd9222f764a6afcb28fa"
+      "sha256": "b504907ebd5d6ad2f976b15592abe2e36b14c3c77d0695b7a700c5239307f9f9"
     },
     {
       "id": "H_Budai_Gergely",
@@ -33,9 +33,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1613824,
+      "bytes": 1499136,
       "path": "hu/H_Budai_Gergely.sqlite3",
-      "sha256": "cd0b23236f31af9f28e79b4d1e420314118d5d0652dc4efba0e39668d1e2047d"
+      "sha256": "64a6053f7aadc74de7066b8d9c1524c8b8f63ff8dbd71565fc103724b11a6dfe"
     },
     {
       "id": "H_Csia",
@@ -45,9 +45,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1376256,
+      "bytes": 1261568,
       "path": "hu/H_Csia.sqlite3",
-      "sha256": "8072ce2d3bc5745e9bd658d95ee3b6a649cf3527f8667bd4d7312bd5fabc8a27"
+      "sha256": "0fd3fdb825d9105587223a19dff0249e2e65573ab9a9c3424ef69387cdf072ac"
     },
     {
       "id": "H_Czegledy",
@@ -57,9 +57,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1376256,
+      "bytes": 1261568,
       "path": "hu/H_Czegledy.sqlite3",
-      "sha256": "f590e0bf0925200c3c94ce030518c21ae21e3941bf713ef3f7b415dc28c583dd"
+      "sha256": "955b79adb684656c665c254f7f8099d3b8949e62fcc8326a687abffb85c51d9f"
     },
     {
       "id": "H_Egyszeru",
@@ -69,9 +69,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1556480,
+      "bytes": 1437696,
       "path": "hu/H_Egyszeru.sqlite3",
-      "sha256": "f3773973e1609df4e75a726d0fd15928457640ef0bc0bd5aea7490ba8a4e9338"
+      "sha256": "c5b3d5506b3b42b2a289d0bacbc4e63046f79622b3c13c67160c6e6c817408f8"
     },
     {
       "id": "H_IMIT",
@@ -81,9 +81,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 39,
       "verses": 23145,
-      "bytes": 3989504,
+      "bytes": 3649536,
       "path": "hu/H_IMIT.sqlite3",
-      "sha256": "36801cb2cbbc02c28825ac9ccafe7c0b690333caf378a730c8a82109fcda8992"
+      "sha256": "9c05bc0a953b1cd2c2b8ebf309f4657126abe21b43cf4f9e316ad5c830c0cf49"
     },
     {
       "id": "H_Kaldi",
@@ -93,9 +93,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5603328,
+      "bytes": 5136384,
       "path": "hu/H_Kaldi.sqlite3",
-      "sha256": "d25036bb07863af229372b9b9e963830670af5e94ea058cdccf897cbe3115fec"
+      "sha256": "1633e25cf57018e36076f5087a99bb98535be0db75254aa9ce9e0becb5cf2584"
     },
     {
       "id": "H_Kaldi_SZIT",
@@ -105,9 +105,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5472256,
+      "bytes": 5001216,
       "path": "hu/H_Kaldi_SZIT.sqlite3",
-      "sha256": "73c3f2e4b376fdfa2660479313975d78aacf935e85d12a1e27fb776b66146656"
+      "sha256": "3eaad759747e36d6cf7db97d87542f24f3c9138f2efa86490893e82639afb60c"
     },
     {
       "id": "H_Karoli_HG",
@@ -117,9 +117,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5697536,
+      "bytes": 5218304,
       "path": "hu/H_Karoli_HG.sqlite3",
-      "sha256": "6851c867607518e06bbd32e73f44209df4a4474c4c328313ac5c263da9b95e9e"
+      "sha256": "25a7ca52f8a276c3a98692b0741504b029acff99fbac7119618502007a2f3864"
     },
     {
       "id": "H_Karoli_Sz_P",
@@ -129,9 +129,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5771264,
+      "bytes": 5287936,
       "path": "hu/H_Karoli_Sz_P.sqlite3",
-      "sha256": "5c5742a5b19bab39f26803f61cd6109d4c636768b80d2a47e522e1fe040a65c7"
+      "sha256": "f49327387ac74b65463cd0289e98adea3ce10ff34bfbb70e4f6835a4ed88995e"
     },
     {
       "id": "H_Karoli_snc",
@@ -141,9 +141,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5693440,
+      "bytes": 5214208,
       "path": "hu/H_Karoli_snc.sqlite3",
-      "sha256": "230705a9f92baf5f17b95353df1c50ced11954561de41f15f981583bd898c931"
+      "sha256": "4d4f53692ca9dde08614b1ae184e64a4eb69d024d27fab4b3296076aedf25f85"
     },
     {
       "id": "H_Kecskemethy",
@@ -153,9 +153,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5500928,
+      "bytes": 5033984,
       "path": "hu/H_Kecskemethy.sqlite3",
-      "sha256": "9aaa108141eedf154bc8cd50061845f48b9d90b02a8e333c85338b619db0c780"
+      "sha256": "d5d0bd4f97f3b20fb36bf169d1a058ae4d42878c9e8a719c569fe76162732954"
     },
     {
       "id": "H_Masznyik",
@@ -165,9 +165,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1298432,
+      "bytes": 1187840,
       "path": "hu/H_Masznyik.sqlite3",
-      "sha256": "1b399a05d76cb1178cc80a1c1553c7dd15dd3422112f54bd51ed45c00b10517a"
+      "sha256": "33dc1e28fc88f0c71f31e070ca5748a696c6444e9785a99875b0de56bcd34414"
     },
     {
       "id": "H_Protest",
@@ -177,9 +177,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5349376,
+      "bytes": 4898816,
       "path": "hu/H_Protest.sqlite3",
-      "sha256": "f25436bcdf0331a90d0d9da82559068fbc6b3a3037eb80a9ca1172531430cab5"
+      "sha256": "7c8f89527f543adc293b3f82dd4485ba4f3e9d2dd5b4a5236c41dab5435cf905"
     },
     {
       "id": "H_Raffay",
@@ -189,9 +189,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1335296,
+      "bytes": 1220608,
       "path": "hu/H_Raffay.sqlite3",
-      "sha256": "f142c6381be884c72151a2352f274b0489b1b03504ce1542b531802bad1893c5"
+      "sha256": "e8e08db17780cf03dc2de9b540b37654f933245a9500879e92f8cff3f342377a"
     },
     {
       "id": "H_Ravasz",
@@ -201,9 +201,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1343488,
+      "bytes": 1236992,
       "path": "hu/H_Ravasz.sqlite3",
-      "sha256": "1fed9003edae8aa3453680d17097d75e60a59f84a2bc992f17f65ba4345e008d"
+      "sha256": "a7689df22a55303629875d0d06f65427cd72d910bbc47d4199fd88de19008240"
     },
     {
       "id": "H_Soos",
@@ -213,9 +213,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1302528,
+      "bytes": 1191936,
       "path": "hu/H_Soos.sqlite3",
-      "sha256": "f483a9d4249e455ebb7e7d2b3a62073fd2ebd8b24b1ed4ed74548966e15c59d3"
+      "sha256": "b02d62ed6b2081a8b1d6af1a5b276cee13cd4a30e53c3b3c4d0803f6a05e877c"
     },
     {
       "id": "H_Vida",
@@ -225,21 +225,21 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1400832,
+      "bytes": 1286144,
       "path": "hu/H_Vida.sqlite3",
-      "sha256": "fd922f6ebf35db2cb02bf2386026ed522a97a2aa3df4c941de4a8e953a03092b"
+      "sha256": "964b15e9b8a8b8f2cc4591883aa62a5e165eb6191d5cee87922fa9c3e3689dce"
     },
     {
       "id": "H_rev_Karoli_KSZE",
       "name": "Revideált Károli (KSZE, 2011)",
       "language": "hu",
       "collection": "Complete Bible",
-      "source": "https://github.com/peterpolgar/Biblia-json-xml",
+      "source": "https://baranyilaszlozsolt.com/theword-magyar-bibliak",
       "books": 66,
       "verses": 31104,
-      "bytes": 5816320,
+      "bytes": 5320704,
       "path": "hu/H_rev_Karoli_KSZE.sqlite3",
-      "sha256": "efc07610c7c357464fc13e46e3ddb4c4e6f5a4609f6016586500fa67a83c6020"
+      "sha256": "7631cec51c35e9710987d9f2bf72686c58007535f1c199e4a663835bafb53b99"
     },
     {
       "id": "H_rev_Karoli_veritas",
@@ -249,9 +249,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5767168,
+      "bytes": 5287936,
       "path": "hu/H_rev_Karoli_veritas.sqlite3",
-      "sha256": "8d163ae472db797b608e5ab15e0898e908a045f45fe2e761627efacdeefc63ba"
+      "sha256": "e46b2d5865bc53713e57ac026f5561387e1f29e6394a2bc70a1eda9dfb46d3cb"
     }
   ]
 }
