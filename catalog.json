@@ -2,16 +2,112 @@
   "version": 1,
   "translations": [
     {
+      "id": "E_KJV_1769",
+      "name": "King James Version (1769)",
+      "language": "en",
+      "collection": "Complete Bible",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 77,
+      "verses": 36974,
+      "bytes": 13246464,
+      "path": "en/E_KJV_1769.sqlite3",
+      "sha256": "c44ed4f331addfc0f50e1013c0c4709c48416ffdcb0125c28784842f5c0f8140"
+    },
+    {
+      "id": "F_Agricola_NT",
+      "name": "Mikael Agricola – Se Wsi Testamenti",
+      "language": "fi",
+      "collection": "New Testament",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 27,
+      "verses": 7924,
+      "bytes": 2859008,
+      "path": "fi/F_Agricola_NT.sqlite3",
+      "sha256": "2bc4b8701bdd43def2932b4cb83f549d86cd4f0fc3c70201b5152f4aa8865e49"
+    },
+    {
+      "id": "F_Agricola_OT",
+      "name": "Mikael Agricola – Vanhan testamentin osia",
+      "language": "fi",
+      "collection": "Selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 30,
+      "verses": 4981,
+      "bytes": 1798144,
+      "path": "fi/F_Agricola_OT.sqlite3",
+      "sha256": "3ffe2686fc77914a8fba1ef6bdac5d13af0833b7e1029167f7138d348de7adfa"
+    },
+    {
+      "id": "F_Pyha_Raamattu_1642",
+      "name": "Coco Pyhä Raamattu (1642) – osia",
+      "language": "fi",
+      "collection": "Selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 68,
+      "verses": 30298,
+      "bytes": 11628544,
+      "path": "fi/F_Pyha_Raamattu_1642.sqlite3",
+      "sha256": "0401b779fab11c26107378274b27e74ecb640812a0af63042f4a78335cef8e16"
+    },
+    {
+      "id": "H_Apor_b",
+      "name": "Apor-kódex (15. század) (betűhű)",
+      "language": "hu",
+      "collection": "Selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 7,
+      "verses": 1553,
+      "bytes": 466944,
+      "path": "hu/H_Apor_b.sqlite3",
+      "sha256": "bdddc919f2af923d2f846a29003ff433f9da26acc2446b47d7792678ab6b16f4"
+    },
+    {
+      "id": "H_Apor_n",
+      "name": "Apor-kódex (15. század) (normalizált)",
+      "language": "hu",
+      "collection": "Selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 7,
+      "verses": 1553,
+      "bytes": 475136,
+      "path": "hu/H_Apor_n.sqlite3",
+      "sha256": "14ed087412ba175b2f3aaccafa2dedd14e7e7aa03388538b5d5332fa39912131"
+    },
+    {
       "id": "H_Aranyas",
       "name": "Aranyos Biblia (1685)",
       "language": "hu",
       "collection": "Complete Bible",
-      "source": "https://github.com/peterpolgar/Biblia-json-xml",
+      "source": "https://github.com/nytud/parallelbible",
       "books": 66,
-      "verses": 31102,
-      "bytes": 5824512,
+      "verses": 31150,
+      "bytes": 11833344,
       "path": "hu/H_Aranyas.sqlite3",
-      "sha256": "bc18c146ec7ad3915d1120bdf060b8cb5bfc0074f82f56b3fd0389c8e0ab4a9a"
+      "sha256": "f360aa775aad15c8a5b3515a11729ab8dab2fb5d14d5a0ab1fb0649d3946bffc"
+    },
+    {
+      "id": "H_Becsi_b",
+      "name": "Bécsi kódex (15. század) (betűhű)",
+      "language": "hu",
+      "collection": "Old Testament selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 18,
+      "verses": 2502,
+      "bytes": 1105920,
+      "path": "hu/H_Becsi_b.sqlite3",
+      "sha256": "b14133cc492adc3913aaa1d8cec58f6497037b96eaa84f90ffae20a6a432189d"
+    },
+    {
+      "id": "H_Becsi_n",
+      "name": "Bécsi kódex (15. század) (normalizált)",
+      "language": "hu",
+      "collection": "Old Testament selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 18,
+      "verses": 2502,
+      "bytes": 1060864,
+      "path": "hu/H_Becsi_n.sqlite3",
+      "sha256": "1b5a52ddd4af607120e87eda05416173e91fd129b815a4cc68c3c53e5b96eb58"
     },
     {
       "id": "H_Bekes-Dalos",
@@ -21,9 +117,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1257472,
+      "bytes": 1265664,
       "path": "hu/H_Bekes-Dalos.sqlite3",
-      "sha256": "b504907ebd5d6ad2f976b15592abe2e36b14c3c77d0695b7a700c5239307f9f9"
+      "sha256": "f4def74925fd65216e08a57f920edf45e2bcef7f0722e5ddbd591440ba5b79c2"
     },
     {
       "id": "H_Budai_Gergely",
@@ -33,9 +129,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1499136,
+      "bytes": 1507328,
       "path": "hu/H_Budai_Gergely.sqlite3",
-      "sha256": "64a6053f7aadc74de7066b8d9c1524c8b8f63ff8dbd71565fc103724b11a6dfe"
+      "sha256": "3123fb3cee19dd9ff305950052894ac190ea1978d251bbd61b3eaf4a2beac69e"
     },
     {
       "id": "H_Csia",
@@ -45,9 +141,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1261568,
+      "bytes": 1269760,
       "path": "hu/H_Csia.sqlite3",
-      "sha256": "0fd3fdb825d9105587223a19dff0249e2e65573ab9a9c3424ef69387cdf072ac"
+      "sha256": "bec2de548ff66d372cb41b48c98ff592049e23da1922aac761832673f9e4256e"
     },
     {
       "id": "H_Czegledy",
@@ -57,9 +153,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1261568,
+      "bytes": 1269760,
       "path": "hu/H_Czegledy.sqlite3",
-      "sha256": "955b79adb684656c665c254f7f8099d3b8949e62fcc8326a687abffb85c51d9f"
+      "sha256": "9ff722a42772e499b085679bcf090880e7e049996884614a936ec7014a35b454"
     },
     {
       "id": "H_Egyszeru",
@@ -69,9 +165,33 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1437696,
+      "bytes": 1445888,
       "path": "hu/H_Egyszeru.sqlite3",
-      "sha256": "c5b3d5506b3b42b2a289d0bacbc4e63046f79622b3c13c67160c6e6c817408f8"
+      "sha256": "06247112f34b3a95c086232ab813b8d686beff9dbb84c6887d13957d5a74cb07"
+    },
+    {
+      "id": "H_Heltai_1565_b",
+      "name": "Heltai Gáspár Újtestamentuma (1565) (betűhű)",
+      "language": "hu",
+      "collection": "New Testament",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 27,
+      "verses": 7923,
+      "bytes": 3260416,
+      "path": "hu/H_Heltai_1565_b.sqlite3",
+      "sha256": "c6419486ed03f23c58dc8f8d31df13d159d5f9e9db733b86f120855732c0fa98"
+    },
+    {
+      "id": "H_Heltai_1565_n",
+      "name": "Heltai Gáspár Újtestamentuma (1565) (normalizált)",
+      "language": "hu",
+      "collection": "New Testament",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 27,
+      "verses": 7923,
+      "bytes": 3006464,
+      "path": "hu/H_Heltai_1565_n.sqlite3",
+      "sha256": "d0dd31c044ed442e5ed6b76b4bcba1dd199c6973d3cd7e57ac3681e17c4d90e6"
     },
     {
       "id": "H_IMIT",
@@ -81,9 +201,33 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 39,
       "verses": 23145,
-      "bytes": 3649536,
+      "bytes": 3657728,
       "path": "hu/H_IMIT.sqlite3",
-      "sha256": "9c05bc0a953b1cd2c2b8ebf309f4657126abe21b43cf4f9e316ad5c830c0cf49"
+      "sha256": "37b3aed8d8287a9a23084f5f96be979b9090c3d68f353a74463f6332f65ef340"
+    },
+    {
+      "id": "H_Jordanszky_b",
+      "name": "Jordánszky-kódex (1516–1519) (betűhű)",
+      "language": "hu",
+      "collection": "New Testament selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 14,
+      "verses": 5749,
+      "bytes": 2170880,
+      "path": "hu/H_Jordanszky_b.sqlite3",
+      "sha256": "0b2e3c9d253e5ef6779dadb6ec65c51bbc5f1e4cf3ce0cc2508e1169e61622e3"
+    },
+    {
+      "id": "H_Jordanszky_n",
+      "name": "Jordánszky-kódex (1516–1519) (normalizált)",
+      "language": "hu",
+      "collection": "New Testament selections",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 14,
+      "verses": 5749,
+      "bytes": 2183168,
+      "path": "hu/H_Jordanszky_n.sqlite3",
+      "sha256": "90d1432991f6b683cd2c344318ad23ce8dfb9a125f10c7c5282f9de47fd0a508"
     },
     {
       "id": "H_Kaldi",
@@ -93,9 +237,33 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5136384,
+      "bytes": 5144576,
       "path": "hu/H_Kaldi.sqlite3",
-      "sha256": "1633e25cf57018e36076f5087a99bb98535be0db75254aa9ce9e0becb5cf2584"
+      "sha256": "d47d0693e66d2f4d235edabf4f1d8268bf571922ce49c1c156d6624267c01286"
+    },
+    {
+      "id": "H_Kaldi_1626_b",
+      "name": "Káldi György Bibliája (1626) (betűhű)",
+      "language": "hu",
+      "collection": "New Testament and appendices",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 30,
+      "verses": 9286,
+      "bytes": 3629056,
+      "path": "hu/H_Kaldi_1626_b.sqlite3",
+      "sha256": "e2d899f427c68a5f8ee735bb15c6bd8631cee8d9085477076b894655a10718f9"
+    },
+    {
+      "id": "H_Kaldi_1626_n",
+      "name": "Káldi György Bibliája (1626) (normalizált)",
+      "language": "hu",
+      "collection": "New Testament and appendices",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 30,
+      "verses": 9286,
+      "bytes": 3325952,
+      "path": "hu/H_Kaldi_1626_n.sqlite3",
+      "sha256": "539075020bfd8a274b6ccbe826271eadebdd7096cbeeccbda23997485cc64d0b"
     },
     {
       "id": "H_Kaldi_SZIT",
@@ -105,21 +273,45 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5001216,
+      "bytes": 5009408,
       "path": "hu/H_Kaldi_SZIT.sqlite3",
-      "sha256": "3eaad759747e36d6cf7db97d87542f24f3c9138f2efa86490893e82639afb60c"
+      "sha256": "c6e665465b08387bbedf64319958aa180d55d28e5e60f039348100085df1f15e"
+    },
+    {
+      "id": "H_Karoli_1590_b",
+      "name": "Vizsolyi Biblia – Újszövetség (1590) (betűhű)",
+      "language": "hu",
+      "collection": "New Testament",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 27,
+      "verses": 7937,
+      "bytes": 3272704,
+      "path": "hu/H_Karoli_1590_b.sqlite3",
+      "sha256": "780bfd477e17843496a65942d441d93398b2c3cf7d1d2dc1b309c000babab0f3"
+    },
+    {
+      "id": "H_Karoli_1590_n",
+      "name": "Vizsolyi Biblia – Újszövetség (1590) (normalizált)",
+      "language": "hu",
+      "collection": "New Testament",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 27,
+      "verses": 7937,
+      "bytes": 3088384,
+      "path": "hu/H_Karoli_1590_n.sqlite3",
+      "sha256": "90b036105563ba8ef45bcc007e47e10877bea6f89504986b70f3363e6e8152a1"
     },
     {
       "id": "H_Karoli_HG",
-      "name": "Károli Biblia (Harmai Gábor-modul)",
+      "name": "Károli Biblia (1908, korábbi HG-azonosító)",
       "language": "hu",
       "collection": "Complete Bible",
-      "source": "https://github.com/peterpolgar/Biblia-json-xml",
+      "source": "https://github.com/nytud/parallelbible",
       "books": 66,
-      "verses": 31102,
-      "bytes": 5218304,
+      "verses": 31070,
+      "bytes": 11206656,
       "path": "hu/H_Karoli_HG.sqlite3",
-      "sha256": "25a7ca52f8a276c3a98692b0741504b029acff99fbac7119618502007a2f3864"
+      "sha256": "6a806b005bc358caef7ccb2237d1402025d8939541244dd8063c4c82ef769b39"
     },
     {
       "id": "H_Karoli_Sz_P",
@@ -129,21 +321,21 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5287936,
+      "bytes": 5296128,
       "path": "hu/H_Karoli_Sz_P.sqlite3",
-      "sha256": "f49327387ac74b65463cd0289e98adea3ce10ff34bfbb70e4f6835a4ed88995e"
+      "sha256": "119ea2bf7f2aa4c55de911e3361ac4a293b084ecd0f064471f8e808375c0e2a7"
     },
     {
       "id": "H_Karoli_snc",
-      "name": "Károli Biblia (1908-as revízió alapján, szinkronizált)",
+      "name": "Károli Biblia (1908, Párhuzamos Bibliakorpusz)",
       "language": "hu",
       "collection": "Complete Bible",
-      "source": "https://github.com/peterpolgar/Biblia-json-xml",
+      "source": "https://github.com/nytud/parallelbible",
       "books": 66,
-      "verses": 31102,
-      "bytes": 5230592,
+      "verses": 31070,
+      "bytes": 11268096,
       "path": "hu/H_Karoli_snc.sqlite3",
-      "sha256": "c0a537b093abfcc3266801d5491478d8c80ef5b47c6594f8b1d62081f05129bc"
+      "sha256": "69dcac6b7106637742dcbe69962710f1aafffd259f158e5897909440ab73dfdb"
     },
     {
       "id": "H_Kecskemethy",
@@ -153,9 +345,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5033984,
+      "bytes": 5042176,
       "path": "hu/H_Kecskemethy.sqlite3",
-      "sha256": "d5d0bd4f97f3b20fb36bf169d1a058ae4d42878c9e8a719c569fe76162732954"
+      "sha256": "63b1fe38dc353bc7487240e6112950d8b2ebce57cc114a698ed1b72e7b674794"
     },
     {
       "id": "H_Masznyik",
@@ -165,9 +357,57 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1187840,
+      "bytes": 1196032,
       "path": "hu/H_Masznyik.sqlite3",
-      "sha256": "33dc1e28fc88f0c71f31e070ca5748a696c6444e9785a99875b0de56bcd34414"
+      "sha256": "941a1222dfb168ddf39f9e079bef8860d8d21160487ff7992f2ff543bedf26c2"
+    },
+    {
+      "id": "H_Muncheni_b",
+      "name": "Müncheni kódex (1466) (betűhű)",
+      "language": "hu",
+      "collection": "Gospels",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 4,
+      "verses": 3770,
+      "bytes": 1404928,
+      "path": "hu/H_Muncheni_b.sqlite3",
+      "sha256": "156aa547ab2adee92c1768214ff5e5d9f435b4415e90e321ef49cf0c937c922a"
+    },
+    {
+      "id": "H_Muncheni_n",
+      "name": "Müncheni kódex (1466) (normalizált)",
+      "language": "hu",
+      "collection": "Gospels",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 4,
+      "verses": 3770,
+      "bytes": 1306624,
+      "path": "hu/H_Muncheni_n.sqlite3",
+      "sha256": "1a1a823de2007d5bd2ddfe0c6680844d95d4c60756fb9eb8c23cf8c171c9714f"
+    },
+    {
+      "id": "H_Pesti_1536_b",
+      "name": "Pesti Gábor Újtestamentuma (1536) (betűhű)",
+      "language": "hu",
+      "collection": "Gospels",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 4,
+      "verses": 3755,
+      "bytes": 1400832,
+      "path": "hu/H_Pesti_1536_b.sqlite3",
+      "sha256": "4bf39f6a846b0d8fc0d3607c001eb3e7701a29a2d50e7a65d433eb9a41183c0a"
+    },
+    {
+      "id": "H_Pesti_1536_n",
+      "name": "Pesti Gábor Újtestamentuma (1536) (normalizált)",
+      "language": "hu",
+      "collection": "Gospels",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 4,
+      "verses": 3755,
+      "bytes": 1376256,
+      "path": "hu/H_Pesti_1536_n.sqlite3",
+      "sha256": "1b3854924fa45af7772e8ecf75e08bae76838bb2250c6fb98eff341be61a337d"
     },
     {
       "id": "H_Protest",
@@ -177,9 +417,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 4898816,
+      "bytes": 4907008,
       "path": "hu/H_Protest.sqlite3",
-      "sha256": "7c8f89527f543adc293b3f82dd4485ba4f3e9d2dd5b4a5236c41dab5435cf905"
+      "sha256": "23840d87a591a00d7bcea3a90916113f43bc24e283ed625f478d39b930f2a0ff"
     },
     {
       "id": "H_Raffay",
@@ -189,9 +429,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1220608,
+      "bytes": 1228800,
       "path": "hu/H_Raffay.sqlite3",
-      "sha256": "e8e08db17780cf03dc2de9b540b37654f933245a9500879e92f8cff3f342377a"
+      "sha256": "6e9fe56089573b833f6079f75bea8b5de9b6c062349b6ebb8ca0e4e650198eba"
     },
     {
       "id": "H_Ravasz",
@@ -201,9 +441,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1236992,
+      "bytes": 1245184,
       "path": "hu/H_Ravasz.sqlite3",
-      "sha256": "a7689df22a55303629875d0d06f65427cd72d910bbc47d4199fd88de19008240"
+      "sha256": "04f0dc2464a04cf1da3300828c0d549119fb42ebf426cbf452f89dbe7d795e95"
     },
     {
       "id": "H_Soos",
@@ -213,9 +453,33 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1191936,
+      "bytes": 1200128,
       "path": "hu/H_Soos.sqlite3",
-      "sha256": "b02d62ed6b2081a8b1d6af1a5b276cee13cd4a30e53c3b3c4d0803f6a05e877c"
+      "sha256": "19d767e39b0ac6c231c617ff0dc5f7f14a1f3799e4ed3c640e7a44ea78e815d3"
+    },
+    {
+      "id": "H_Sylvester_1541_b",
+      "name": "Sylvester János Újtestamentuma (1541) (betűhű)",
+      "language": "hu",
+      "collection": "New Testament",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 27,
+      "verses": 7899,
+      "bytes": 3702784,
+      "path": "hu/H_Sylvester_1541_b.sqlite3",
+      "sha256": "8b72d7f87c70c10462b1122200d0c1bc85f3bab8f6e6a701ae760fd21353bfcb"
+    },
+    {
+      "id": "H_Sylvester_1541_n",
+      "name": "Sylvester János Újtestamentuma (1541) (normalizált)",
+      "language": "hu",
+      "collection": "New Testament",
+      "source": "https://github.com/nytud/parallelbible",
+      "books": 27,
+      "verses": 7899,
+      "bytes": 3461120,
+      "path": "hu/H_Sylvester_1541_n.sqlite3",
+      "sha256": "abbfe86b51368457e591d5ec72bd831cb859999d04e671417d2a38fa49f1f56b"
     },
     {
       "id": "H_Vida",
@@ -225,9 +489,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 27,
       "verses": 7957,
-      "bytes": 1286144,
+      "bytes": 1294336,
       "path": "hu/H_Vida.sqlite3",
-      "sha256": "964b15e9b8a8b8f2cc4591883aa62a5e165eb6191d5cee87922fa9c3e3689dce"
+      "sha256": "bc054a52204e13ec0ba0b698c34e80444a919c7c23a3964885f98cec324263d6"
     },
     {
       "id": "H_rev_Karoli_KSZE",
@@ -237,9 +501,9 @@
       "source": "https://baranyilaszlozsolt.com/theword-magyar-bibliak",
       "books": 66,
       "verses": 31104,
-      "bytes": 5320704,
+      "bytes": 5328896,
       "path": "hu/H_rev_Karoli_KSZE.sqlite3",
-      "sha256": "7631cec51c35e9710987d9f2bf72686c58007535f1c199e4a663835bafb53b99"
+      "sha256": "e65fec423210fe8087e9adfadcdc34b8cc55999b1e7349af8d573d877016f5a9"
     },
     {
       "id": "H_rev_Karoli_veritas",
@@ -249,9 +513,9 @@
       "source": "https://github.com/peterpolgar/Biblia-json-xml",
       "books": 66,
       "verses": 31102,
-      "bytes": 5287936,
+      "bytes": 5296128,
       "path": "hu/H_rev_Karoli_veritas.sqlite3",
-      "sha256": "e46b2d5865bc53713e57ac026f5561387e1f29e6394a2bc70a1eda9dfb46d3cb"
+      "sha256": "fcaf6c492a7dcb0f9e279540a0512369cf563c7a2a70b93c3d81a3ed5427ab7d"
     }
   ]
 }
